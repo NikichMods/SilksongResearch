@@ -25,6 +25,8 @@ Steam 1.1.33404, same IL and UnityPy evidence as above. Read CustomSceneManager.
 
 Bay_04 is SWAMP 36. Bay_Open_Sea is Disabled. Two examined Bay boss bundles had no matching direct CustomSceneManager component. Do not classify all content by file prefix or infer DLC ownership from these zones. These are serialized inputs, not a census of reachable areas.
 
+Serialized TransitionPoint destinations on this build link Bay_03 → Bay_04 → Shadow_23 and Bay_02 → Bay_05 → Aqueduct_05. These give two candidate routes for checking changes in map zone and audio. The links alone do not establish which gates are traversable in a particular save.
+
 Native camera magnitudes are 0.02 for KELP, 0.0325 for UNDERSEA, PEAK and CRADLE CHALLENGE and 0.05 for base. All five groups have identical random gap bounds. OnSceneStarted can switch audio source mid-event without starting a new rumble. Treat room selection and event lifetime separately.
 
 ### Sound and image

@@ -4,4 +4,4 @@
 
 [Duration and controller feedback](WorldRumble.md#duration-and-controller-feedback) • static timing, vibration curve and strength consumers.
 
-[Map zones and local overrides](WorldRumble.md#map-zones-and-local-overrides) • Abyss, Bay and special group selection, serialized exclusions and transition limits.
+[Map zones and local overrides](WorldRumble.md#map-zones-and-local-overrides) • Abyss, Bay and special group selection, serialized exclusions, Bay border links and transition limits.
