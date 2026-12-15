@@ -1,3 +1,3 @@
 # Research index
 
-Steam for Windows, build 27374781. No earlier accepted findings. Distinguish static evidence from live gameplay.
+[World rumble](WorldRumble.md) • Steam Windows 1.1.33404, static IL and serialized evidence. Live playback and music ducking remain open.
